@@ -1,0 +1,7 @@
+streamlit
+sentence-transformers
+rank_bm25
+PySastrawi
+pandas
+numpy
+torch
